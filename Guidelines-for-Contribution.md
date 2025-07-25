@@ -4,36 +4,6 @@
 Thank you for your interest in contributing to GoDAM! This document provides guidelines and information for contributors to help maintain a healthy and collaborative development environment.
 
 
-## Table of Contents
-
-
-- [Contributing to GoDAM](#contributing-to-godam)
-	- [Table of Contents](#table-of-contents)
-	- [About GoDAM](#about-godam)
-		- [Repository Structure](#repository-structure)
-	- [Ways to Contribute](#ways-to-contribute)
-		- [🐛 Bug Reports](#-bug-reports)
-		- [💡 Feature Requests](#-feature-requests)
-		- [📝 Documentation](#-documentation)
-		- [🔧 Code Contributions](#-code-contributions)
-		- [🌍 Translations](#-translations)
-		- [🧪 Testing](#-testing)
-	- [Development Setup](#development-setup)
-		- [Prerequisites](#prerequisites)
-		- [Local Environment Setup](#local-environment-setup)
-		- [Development Scripts](#development-scripts)
-	- [Coding Standards](#coding-standards)
-		- [PHP Standards](#php-standards)
-		- [JavaScript Standards](#javascript-standards)
-		- [CSS/SCSS Standards](#cssscss-standards)
-		- [Translation](#translation)
-	- [Development Workflow](#development-workflow)
-		- [Branch Naming](#branch-naming)
-		- [Commit Messages](#commit-messages)
-			- [Types](#types)
-			- [Examples](#examples)
-
-
 ## About GoDAM
 
 
