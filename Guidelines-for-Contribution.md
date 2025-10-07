@@ -106,11 +106,14 @@ Test new features and provide feedback on beta releases.
   - The plugin code should be present in `wp-content/plugins/godam/`
   - Activate the plugin
 
-5. **Setup constants that can be used for development and testing **
+5. **Setup constants that can be used for development and testing**
+
 Constants would be required to be added in `wp-config.php` for dev endpoints:
+```php
 define( 'RTGODAM_API_BASE', 'https://app-godam-preprod.rt.gw' );
 define( 'RTGODAM_ANALYTICS_BASE', 'https://analytics.godam.rt.gw' );
 define( 'RTGODAM_IS_LOCAL', true ); // This constant will make sure media transcoding/re-transcoding requests will be restricted for the local development environment.
+```
 
 
 ### Development Scripts
