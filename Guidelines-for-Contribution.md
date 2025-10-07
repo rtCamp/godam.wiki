@@ -110,8 +110,6 @@ Test new features and provide feedback on beta releases.
 
 Constants would be required to be added in `wp-config.php` for dev endpoints:
 ```php
-define( 'RTGODAM_API_BASE', 'https://app-godam-preprod.rt.gw' );
-define( 'RTGODAM_ANALYTICS_BASE', 'https://analytics.godam.rt.gw' );
 define( 'RTGODAM_IS_LOCAL', true ); // This constant will make sure media transcoding/re-transcoding requests will be restricted for the local development environment.
 ```
 
